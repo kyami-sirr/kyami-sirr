@@ -1,184 +1,91 @@
-<!-- Profil GitHub kyami-sirr. Edit bagian yang perlu saja -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Muhammad%20Yasir%20Assafa&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Robotics%20%7C%20ROS2%20%7C%20SLAM&descAlignY=62&descSize=20&animation=twinkling" alt="header" />
+<h1>Muhammad Yasir Assafa</h1>
+<p><strong>Robotics · ROS 2 · Simulation · Embedded Systems</strong></p>
+<p>Membangun dan mengeksplorasi sistem robot, dari simulasi hingga tools pendukungnya.</p>
 
-<a href="https://github.com/kyami-sirr">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=5FB3D9&center=true&vCenter=true&width=700&lines=Membangun+robot+dengan+ROS2;Simulasi+di+Gazebo%2C+visualisasi+di+RViz2;Memetakan+dunia+dengan+algoritma+SLAM;Terbuka+untuk+diskusi+dan+kolaborasi" alt="typing" />
+<a href="#proyek-pilihan">Proyek</a> ·
+<a href="#fokus">Fokus</a> ·
+<a href="#toolbox">Toolbox</a> ·
+<a href="https://github.com/kyami-sirr?tab=repositories">Semua repository</a>
+
+<br/><br/>
+
+<a href="https://github.com/kyami-sirr/ros2-dashboard">
+  <img src="https://img.shields.io/badge/Featured-ROS2_Dashboard-176B87?style=for-the-badge&logo=github&logoColor=white" alt="Featured project: ROS2 Dashboard" />
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=kyami-sirr&label=Pengunjung&color=2c5364&style=for-the-badge" alt="views" />
-<img src="https://img.shields.io/github/followers/kyami-sirr?label=Followers&style=for-the-badge&color=2c5364&logo=github" alt="followers" />
-<img src="https://img.shields.io/github/stars/kyami-sirr?label=Total%20Stars&style=for-the-badge&color=2c5364&logo=github" alt="stars" />
-
-<br/><br/>
-
-<!-- Menu navigasi, klik untuk lompat ke bagian -->
-<a href="#tentang-saya"><img src="https://img.shields.io/badge/Tentang_Saya-203a43?style=for-the-badge" alt="Tentang Saya" /></a>
-<a href="#proyek-robot-slam"><img src="https://img.shields.io/badge/Proyek_Robot-203a43?style=for-the-badge" alt="Proyek Robot" /></a>
-<a href="#tanya-jawab-singkat"><img src="https://img.shields.io/badge/Tanya_Jawab-203a43?style=for-the-badge" alt="Tanya Jawab" /></a>
-<a href="#tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-203a43?style=for-the-badge" alt="Tech Stack" /></a>
-<a href="#statistik-github"><img src="https://img.shields.io/badge/Statistik-203a43?style=for-the-badge" alt="Statistik" /></a>
-<a href="#kontak"><img src="https://img.shields.io/badge/Kontak-203a43?style=for-the-badge" alt="Kontak" /></a>
+<img src="https://img.shields.io/badge/ROS_2-Jazzy-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2 Jazzy" />
+<img src="https://img.shields.io/badge/Simulation-Gazebo-orange?style=for-the-badge" alt="Gazebo simulation" />
 
 </div>
 
+---
+
+## Tentang
+
+Saya tertarik pada robotika dan cara menyatukan software, sensor, serta simulasi menjadi sistem yang mudah diuji dan dikembangkan. Saat ini fokus eksplorasi saya mencakup **ROS 2**, simulasi robot dengan **Gazebo**, visualisasi di **RViz2**, dan pengembangan tools pendukung.
+
+## Proyek pilihan
+
+| Proyek | Ringkasan |
+| --- | --- |
+| [ROS2 Dashboard](https://github.com/kyami-sirr/ros2-dashboard) | Aplikasi desktop untuk mengelola workflow ROS 2, Gazebo, dan RViz2 dalam simulasi. |
+| [PID-dashboard](https://github.com/kyami-sirr/PID-dashboard) | Eksperimen dashboard kontrol PID. |
+| [ESP32_C3_AI](https://github.com/kyami-sirr/esp32_C3_AI) | Eksperimen seputar ESP32-C3 dan AI. |
+| [Konduktor BBE](https://github.com/kyami-sirr/konduktor-BBE) | Studi komparatif busbar konduktor dengan perhitungan Python dan simulasi FEMM. |
+
+<details>
+<summary><strong>Jelajahi alur sistem robot</strong></summary>
 <br/>
-
-## Tentang Saya
-
-Saya Muhammad Yasir Assafa. Saat ini saya membangun robot berbasis ROS2 dengan algoritma SLAM, memakai Gazebo untuk simulasi dan RViz2 untuk visualisasi.
-
-| | |
-|:--|:--|
-| Sedang dikerjakan | Robot SLAM dengan ROS2, Gazebo, dan RViz2 |
-| Sedang dipelajari | Navigasi otonom dan pemetaan lingkungan |
-| Terbuka untuk | Diskusi dan kolaborasi di bidang robotika |
-
-## Proyek Robot SLAM
-
-Robot yang memetakan lingkungan sambil menentukan posisinya sendiri. Semua dikembangkan dan diuji di simulasi dulu sebelum dicoba pada robot nyata.
-
-### Alur data robot
 
 ```mermaid
 flowchart LR
-  A["Gazebo<br/>simulasi robot dan dunia"] -->|"/scan, /odom"| B["Algoritma SLAM<br/>pemetaan dan lokalisasi"]
-  B -->|"/map, TF"| C["RViz2<br/>visualisasi"]
-  B --> D["Navigasi otonom<br/>(rencana)"]
+    S["Gazebo<br/>Simulasi"] -->|"sensor & state"| R["ROS 2<br/>Nodes dan topics"]
+    R -->|"data robot"| V["RViz2<br/>Visualisasi"]
+    V -. "inspeksi & debugging" .-> R
 ```
 
-### Cara kerja satu siklus SLAM
-
-```mermaid
-sequenceDiagram
-  participant S as Sensor
-  participant O as Odometri
-  participant L as SLAM
-  participant M as Peta
-  S->>L: data scan
-  O->>L: estimasi gerak
-  L->>L: cocokkan scan, perbarui posisi
-  L->>M: perbarui peta
-  M-->>L: peta terkini
-  Note over L,M: diulang terus selama robot bergerak
-```
-
-### Peta jalan
-
-```mermaid
-flowchart LR
-  A["Simulasi<br/>Gazebo"]:::done --> B["Visualisasi<br/>RViz2"]:::done --> C["Pemetaan<br/>SLAM"]:::now --> D["Navigasi<br/>otonom"]:::next --> E["Robot<br/>nyata"]:::next
-  classDef done fill:#1f6feb,color:#ffffff,stroke:none
-  classDef now fill:#e3b341,color:#000000,stroke:none
-  classDef next fill:#30363d,color:#c9d1d9,stroke:none
-```
-
-Biru: selesai. Kuning: sedang dikerjakan. Abu-abu: rencana.
-
-<details>
-<summary><b>Cara menjalankan (klik untuk buka)</b></summary>
-<br/>
-
-```bash
-# Bangun workspace
-cd ~/ros2_ws
-colcon build --symlink-install
-source install/setup.bash
-
-# Jalankan simulasi (ganti nama paket dan launch file)
-ros2 launch <nama_paket> <simulasi>.launch.py
-
-# Buka RViz2
-rviz2
-```
+Alur ini menunjukkan hubungan umum antara simulasi, komunikasi antarkomponen ROS 2, dan visualisasi. Detail implementasi bergantung pada proyek.
 
 </details>
 
 <details>
-<summary><b>Rencana pengembangan (klik untuk buka)</b></summary>
+<summary><strong>Lihat cara saya mengeksplorasi proyek</strong></summary>
 <br/>
 
-- [x] Model robot dan dunia simulasi di Gazebo
-- [x] Visualisasi data sensor di RViz2
-- [ ] Pemetaan dengan algoritma SLAM
-- [ ] Navigasi otonom pada peta yang dibuat
-- [ ] Uji coba pada robot nyata
+- Mulai dari model atau sistem yang bisa diuji dengan aman di simulasi.
+- Amati state dan data sensor melalui tools visualisasi.
+- Pecah sistem menjadi komponen kecil yang mudah dijalankan dan di-debug.
+- Dokumentasikan langkah setup agar eksperimen mudah diulang.
 
 </details>
 
-## Tanya Jawab Singkat
+## Fokus
 
-<details>
-<summary><b>Apa itu SLAM?</b></summary>
-<br/>
+| Area | Yang saya eksplorasi |
+| --- | --- |
+| Robotika | ROS 2, integrasi node, sensor, dan workflow robot |
+| Simulasi | Gazebo untuk menguji skenario sebelum hardware |
+| Visualisasi | RViz2 untuk memeriksa state, sensor, dan hasil simulasi |
+| Pengembangan tools | Dashboard desktop dan antarmuka untuk workflow teknis |
 
-SLAM (Simultaneous Localization and Mapping) adalah cara robot membuat peta lingkungan sambil menentukan posisinya sendiri di peta itu, pada saat yang sama.
+## Toolbox
 
-</details>
+<p>
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
+  <img src="https://img.shields.io/badge/Gazebo-orange?style=flat-square" alt="Gazebo" />
+  <img src="https://img.shields.io/badge/RViz2-4B5563?style=flat-square" alt="RViz2" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
 
-<details>
-<summary><b>Apa itu ROS2?</b></summary>
-<br/>
-
-ROS2 (Robot Operating System 2) adalah kumpulan alat dan pustaka untuk membangun perangkat lunak robot. Bagian-bagian robot saling bertukar data lewat node dan topic.
-
-</details>
-
-<details>
-<summary><b>Kenapa mulai dari Gazebo?</b></summary>
-<br/>
-
-Simulasi membuat saya bisa mencoba algoritma berulang kali tanpa risiko merusak robot, dan tanpa harus menyiapkan lingkungan fisik setiap kali.
-
-</details>
-
-<details>
-<summary><b>Apa fungsi RViz2?</b></summary>
-<br/>
-
-RViz2 menampilkan apa yang "dilihat" robot: data sensor, peta yang sedang dibuat, posisi robot, dan hasil navigasi. Ini sangat membantu untuk debugging.
-
-</details>
-
-## Tech Stack
+---
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ros,py,cpp,linux,ubuntu,git,github,vscode,bash&theme=dark" alt="tech stack" />
+**Tertarik dengan robotika, simulasi, atau tools developer?**<br/>
+Lihat [proyek saya](https://github.com/kyami-sirr?tab=repositories) atau mulai diskusi lewat repository yang relevan.
 
 </div>
-
-## Statistik GitHub
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kyami-sirr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyami-sirr&layout=donut-vertical&theme=tokyonight&hide_border=true&langs_count=6" alt="top languages" />
-
-<img src="https://streak-stats.demolab.com?user=kyami-sirr&theme=tokyonight&hide_border=true" alt="streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kyami-sirr&theme=tokyo-night&hide_border=true&area=true&custom_title=Grafik%20Aktivitas%20GitHub" alt="activity graph" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=kyami-sirr&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" alt="trophies" />
-
-</div>
-
-## Kontak
-
-<div align="center">
-
-<a href="https://linkedin.com/in/kyami-sirr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:emailkamu@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://instagram.com/kyami-sirr"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-
-<br/><br/>
-
-Kalau proyek saya bermanfaat, kasih bintang ya.
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" alt="footer" />
