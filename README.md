@@ -1,91 +1,116 @@
 <div align="center">
 
-<h1>Muhammad Yasir Assafa</h1>
-<p><strong>Robotics · ROS 2 · Simulation · Embedded Systems</strong></p>
-<p>Membangun dan mengeksplorasi sistem robot, dari simulasi hingga tools pendukungnya.</p>
+<h1>ROBOTICS <sub>×</sub> SOFTWARE</h1>
+<p><strong>KYAMI-SIRR</strong> &nbsp;·&nbsp; ROS 2 &nbsp;·&nbsp; Simulation &nbsp;·&nbsp; Embedded Systems</p>
 
-<a href="#proyek-pilihan">Proyek</a> ·
-<a href="#fokus">Fokus</a> ·
-<a href="#toolbox">Toolbox</a> ·
-<a href="https://github.com/kyami-sirr?tab=repositories">Semua repository</a>
+<a href="#project-showcase">PROJECTS</a> &nbsp;·&nbsp;
+<a href="#achievement-dashboard">ACHIEVEMENTS</a> &nbsp;·&nbsp;
+<a href="#engineering-toolbox">TOOLBOX</a> &nbsp;·&nbsp;
+<a href="#system-map">SYSTEM MAP</a>
 
 <br/><br/>
 
-<a href="https://github.com/kyami-sirr/ros2-dashboard">
-  <img src="https://img.shields.io/badge/Featured-ROS2_Dashboard-176B87?style=for-the-badge&logo=github&logoColor=white" alt="Featured project: ROS2 Dashboard" />
-</a>
 <img src="https://img.shields.io/badge/ROS_2-Jazzy-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2 Jazzy" />
-<img src="https://img.shields.io/badge/Simulation-Gazebo-orange?style=for-the-badge" alt="Gazebo simulation" />
+<img src="https://img.shields.io/badge/Gazebo-Harmonic-orange?style=for-the-badge" alt="Gazebo Harmonic" />
+<img src="https://img.shields.io/badge/RViz2-Visualization-425466?style=for-the-badge" alt="RViz2 visualization" />
 
 </div>
 
 ---
 
-## Tentang
+## PROJECT SHOWCASE
 
-Saya tertarik pada robotika dan cara menyatukan software, sensor, serta simulasi menjadi sistem yang mudah diuji dan dikembangkan. Saat ini fokus eksplorasi saya mencakup **ROS 2**, simulasi robot dengan **Gazebo**, visualisasi di **RViz2**, dan pengembangan tools pendukung.
+<p align="center"><sub>PUBLIC PROJECTS · Each card links to its source, stars, and latest activity</sub></p>
 
-## Proyek pilihan
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/kyami-sirr/ros2-dashboard">01 · ROS2 Dashboard</a></h3>
+<p>Desktop control center for ROS 2, Gazebo, and RViz2 simulation workflows.</p>
+<a href="https://github.com/kyami-sirr/ros2-dashboard"><img src="https://img.shields.io/github/languages/top/kyami-sirr/ros2-dashboard?style=flat-square&label=language" alt="ROS2 Dashboard primary language" /></a>
+<a href="https://github.com/kyami-sirr/ros2-dashboard"><img src="https://img.shields.io/github/stars/kyami-sirr/ros2-dashboard?style=flat-square&label=stars" alt="ROS2 Dashboard stars" /></a>
+<a href="https://github.com/kyami-sirr/ros2-dashboard"><img src="https://img.shields.io/github/last-commit/kyami-sirr/ros2-dashboard?style=flat-square&label=updated" alt="ROS2 Dashboard last commit" /></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/kyami-sirr/PID-dashboard">02 · PID Dashboard</a></h3>
+<p>Real-time motor control and monitoring with encoder feedback, Arduino, and PID tuning.</p>
+<a href="https://github.com/kyami-sirr/PID-dashboard"><img src="https://img.shields.io/github/languages/top/kyami-sirr/PID-dashboard?style=flat-square&label=language" alt="PID Dashboard primary language" /></a>
+<a href="https://github.com/kyami-sirr/PID-dashboard"><img src="https://img.shields.io/github/stars/kyami-sirr/PID-dashboard?style=flat-square&label=stars" alt="PID Dashboard stars" /></a>
+<a href="https://github.com/kyami-sirr/PID-dashboard"><img src="https://img.shields.io/github/last-commit/kyami-sirr/PID-dashboard?style=flat-square&label=updated" alt="PID Dashboard last commit" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/kyami-sirr/konduktor-BBE">03 · Busbar Analysis</a></h3>
+<p>Comparative copper, aluminium, and AAAC busbar study with Python calculations and FEMM simulation.</p>
+<a href="https://github.com/kyami-sirr/konduktor-BBE"><img src="https://img.shields.io/github/languages/top/kyami-sirr/konduktor-BBE?style=flat-square&label=language" alt="Busbar analysis primary language" /></a>
+<a href="https://github.com/kyami-sirr/konduktor-BBE"><img src="https://img.shields.io/github/stars/kyami-sirr/konduktor-BBE?style=flat-square&label=stars" alt="Busbar analysis stars" /></a>
+<a href="https://github.com/kyami-sirr/konduktor-BBE"><img src="https://img.shields.io/github/last-commit/kyami-sirr/konduktor-BBE?style=flat-square&label=updated" alt="Busbar analysis last commit" /></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/kyami-sirr/esp32_C3_AI">04 · Mini Digital Camera PCB</a></h3>
+<p>KiCad PCB and fabrication outputs for a compact digital camera project.</p>
+<a href="https://github.com/kyami-sirr/esp32_C3_AI"><img src="https://img.shields.io/badge/Design-KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad PCB design" /></a>
+<a href="https://github.com/kyami-sirr/esp32_C3_AI"><img src="https://img.shields.io/github/stars/kyami-sirr/esp32_C3_AI?style=flat-square&label=stars" alt="Mini digital camera PCB stars" /></a>
+<a href="https://github.com/kyami-sirr/esp32_C3_AI"><img src="https://img.shields.io/github/last-commit/kyami-sirr/esp32_C3_AI?style=flat-square&label=updated" alt="Mini digital camera PCB last commit" /></a>
+</td>
+</tr>
+</table>
 
-| Proyek | Ringkasan |
-| --- | --- |
-| [ROS2 Dashboard](https://github.com/kyami-sirr/ros2-dashboard) | Aplikasi desktop untuk mengelola workflow ROS 2, Gazebo, dan RViz2 dalam simulasi. |
-| [PID-dashboard](https://github.com/kyami-sirr/PID-dashboard) | Eksperimen dashboard kontrol PID. |
-| [ESP32_C3_AI](https://github.com/kyami-sirr/esp32_C3_AI) | Eksperimen seputar ESP32-C3 dan AI. |
-| [Konduktor BBE](https://github.com/kyami-sirr/konduktor-BBE) | Studi komparatif busbar konduktor dengan perhitungan Python dan simulasi FEMM. |
+<div align="center">
+<a href="https://github.com/kyami-sirr?tab=repositories"><img src="https://img.shields.io/badge/OPEN-ALL%20REPOSITORIES-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Open all repositories" /></a>
+</div>
+
+## ACHIEVEMENT DASHBOARD
+
+<p align="center"><sub>CONTRIBUTION STREAK · Live activity summary from public GitHub contributions</sub></p>
+
+<div align="center">
+<a href="https://github.com/kyami-sirr">
+<img width="72%" src="https://streak-stats.demolab.com?user=kyami-sirr&theme=github-dark-blue&hide_border=true&border_radius=10" alt="GitHub contribution streak statistics" />
+</a>
+<br/><br/>
+<a href="https://github.com/kyami-sirr?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkyami-sirr&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&color=1f6feb&style=for-the-badge" alt="Public repository count" /></a>
+<a href="https://github.com/kyami-sirr/PID-dashboard"><img src="https://img.shields.io/github/stars/kyami-sirr/PID-dashboard?style=for-the-badge&label=PID%20DASHBOARD%20STARS&color=238636" alt="PID Dashboard stars" /></a>
+</div>
+
+## ENGINEERING TOOLBOX
+
+<p align="center"><sub>TOOLS & TECHNOLOGIES · Across robotics, simulation, controls, and application development</sub></p>
+
+<div align="center">
+<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
+<img src="https://img.shields.io/badge/Gazebo-orange?style=for-the-badge" alt="Gazebo" />
+<img src="https://img.shields.io/badge/RViz2-425466?style=for-the-badge" alt="RViz2" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+<img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</div>
+
+## SYSTEM MAP
+
+<p align="center"><sub>INTERACTIVE OVERVIEW · Expand to inspect a typical robotics simulation workflow</sub></p>
 
 <details>
-<summary><strong>Jelajahi alur sistem robot</strong></summary>
+<summary><strong>Open ROS 2 simulation architecture</strong></summary>
 <br/>
 
 ```mermaid
 flowchart LR
-    S["Gazebo<br/>Simulasi"] -->|"sensor & state"| R["ROS 2<br/>Nodes dan topics"]
-    R -->|"data robot"| V["RViz2<br/>Visualisasi"]
-    V -. "inspeksi & debugging" .-> R
+    SIM["Gazebo<br/>World & robot simulation"] -->|"sensor data / state"| ROS["ROS 2<br/>Nodes · Topics · TF"]
+    ROS -->|"robot state / sensor streams"| VIZ["RViz2<br/>Visualization & inspection"]
+    VIZ -. "debug and iterate" .-> ROS
+    ROS --> CTRL["Control & application logic"]
+    CTRL -->|"commands"| SIM
 ```
 
-Alur ini menunjukkan hubungan umum antara simulasi, komunikasi antarkomponen ROS 2, dan visualisasi. Detail implementasi bergantung pada proyek.
-
+<p><sub>SIMULATION → MESSAGING → VISUALIZATION → ITERATION</sub></p>
 </details>
-
-<details>
-<summary><strong>Lihat cara saya mengeksplorasi proyek</strong></summary>
-<br/>
-
-- Mulai dari model atau sistem yang bisa diuji dengan aman di simulasi.
-- Amati state dan data sensor melalui tools visualisasi.
-- Pecah sistem menjadi komponen kecil yang mudah dijalankan dan di-debug.
-- Dokumentasikan langkah setup agar eksperimen mudah diulang.
-
-</details>
-
-## Fokus
-
-| Area | Yang saya eksplorasi |
-| --- | --- |
-| Robotika | ROS 2, integrasi node, sensor, dan workflow robot |
-| Simulasi | Gazebo untuk menguji skenario sebelum hardware |
-| Visualisasi | RViz2 untuk memeriksa state, sensor, dan hasil simulasi |
-| Pengembangan tools | Dashboard desktop dan antarmuka untuk workflow teknis |
-
-## Toolbox
-
-<p>
-  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
-  <img src="https://img.shields.io/badge/Gazebo-orange?style=flat-square" alt="Gazebo" />
-  <img src="https://img.shields.io/badge/RViz2-4B5563?style=flat-square" alt="RViz2" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
----
 
 <div align="center">
-
-**Tertarik dengan robotika, simulasi, atau tools developer?**<br/>
-Lihat [proyek saya](https://github.com/kyami-sirr?tab=repositories) atau mulai diskusi lewat repository yang relevan.
-
+<sub>SELECT A PROJECT · INSPECT THE SOURCE · TRACK LIVE REPOSITORY ACTIVITY</sub>
 </div>
